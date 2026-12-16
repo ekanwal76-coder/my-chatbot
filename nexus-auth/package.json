@@ -1,0 +1,3 @@
+{"name":"nexus-auth","private":true,"type":"module","scripts":{"dev":"next dev","build":"prisma generate && next build","start":"next start","db":"prisma db push"},
+"dependencies":{"@node-rs/argon2":"^2.0.2","@prisma/client":"^6.19.0","next":"^15.5.9","next-auth":"5.0.0-beta.32","react":"^19.2.3","react-dom":"^19.2.3","zod":"^4.6.7"},
+"overrides":{"postcss":"^8.5.18"},"devDependencies":{"@types/node":"^22.0.0","@types/react":"^19.0.0","prisma":"^6.19.0","typescript":"^5.9.0"}}
